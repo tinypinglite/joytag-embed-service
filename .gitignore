@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+runtime-cache/
+runtime-cache-*/
+model-bundles/
+.model-release/
+src/joytag_embed/_webp_decode.so
+src/joytag_embed/_jpeg_decode.so
